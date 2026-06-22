@@ -1,0 +1,20 @@
+
+function Button({
+  text,
+  onClick,
+  type = "button",
+  className = "",
+}) {
+  return (
+    <button
+      type={type}
+      onClick={onClick}
+      className={`bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition-all duration-300 ${className}`}
+    >
+      {text}
+    </button>
+  );
+}
+
+export default Button;
+
